@@ -1,6 +1,8 @@
 +++
 title = 'Introducing kubectl-eks-viewer Bridge the Gap between kubectl and AWS CLI'
 description = 'kubectl-eks-viewer - A kubectl plugin to seamlessly bridge kubectl and AWS CLI for EKS resource management'
+tags = ['aws', 'eks', 'kubernetes', 'kubectl', 'cli']
+categories = ['AWS', 'DevTools']
 date = 2025-02-01T09:21:51+09:00
 +++
 

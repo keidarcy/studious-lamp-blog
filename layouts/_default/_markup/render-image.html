@@ -1,0 +1,5 @@
+{{- $src := .Destination -}}
+{{- $rawAlt := .Text | plainify -}}
+{{- $filename := $src | replaceRE "^.*/" "" | replaceRE "\\.[A-Za-z0-9]+$" "" | replaceRE "[-_]" " " | title -}}
+{{- $alt := cond (ne $rawAlt "") $rawAlt $filename -}}
+<img src="{{ $src | safeURL }}" alt="{{ $alt }}" loading="lazy" decoding="async"{{ with .Title }} title="{{ . }}"{{ end }}>

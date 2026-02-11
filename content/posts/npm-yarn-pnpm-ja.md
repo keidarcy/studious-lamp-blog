@@ -2,6 +2,8 @@
 title = 'npm/yarn の不足点と pnpm を推す理由(Japanese)'
 date = 2021-12-06T11:46:46+09:00
 description = 'npm vs yarn vs pnpm in Japanese'
+tags = ['nodejs', 'npm', 'yarn', 'pnpm', 'javascript']
+categories = ['Study', 'DevTools']
 +++
 
 ## pnpmとは

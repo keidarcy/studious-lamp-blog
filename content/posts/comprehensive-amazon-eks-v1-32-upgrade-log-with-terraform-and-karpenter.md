@@ -1,6 +1,8 @@
 +++
 title = 'A Comprehensive Amazon EKS v1.32 Upgrade Log with Terraform and Karpenter'
 description = 'Detailed guide on upgrading Amazon EKS to v1.32 using Terraform and Karpenter, focusing on zero-downtime strategy and lessons learned'
+tags = ['aws', 'eks', 'terraform', 'karpenter', 'kubernetes']
+categories = ['AWS', 'IaC']
 date = 2025-04-29T09:21:51+09:00
 +++
 

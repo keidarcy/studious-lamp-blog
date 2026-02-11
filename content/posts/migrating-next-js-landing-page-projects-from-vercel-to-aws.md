@@ -2,6 +2,8 @@
 title = 'Migrating Next.js Landing Page Projects from Vercel to AWS'
 date = 2024-12-30T11:46:46+09:00
 description = 'Migrating Next.js Landing Page Projects from Vercel to AWS, a decision that significantly improved performance and cost efficiency'
+tags = ['nextjs', 'aws', 'migration', 'performance', 'cost-optimization']
+categories = ['AWS', 'Content']
 +++
 
 ## Introduction

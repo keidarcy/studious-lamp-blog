@@ -1,6 +1,8 @@
 +++
 title = 'Introducing E1s the K9s Inspired Cli for Aws Ecs'
 description = 'E1S - Easily Manage AWS ECS Resources in Terminal(~k9s for ECS)'
+tags = ['aws', 'ecs', 'cli', 'devtools', 'e1s']
+categories = ['AWS', 'DevTools']
 date = 2024-04-19T09:21:51+09:00
 +++
 

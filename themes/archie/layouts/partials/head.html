@@ -1,6 +1,6 @@
 <header>
 	<div class="main">
-		<a href="{{ absURL "/" }}">{{ .Site.Title }}</a>
+		<a href="{{ "/" | relURL }}">{{ .Site.Title }}</a>
 	</div>
 	<nav>
 		{{ range .Site.Menus.main }}
@@ -8,7 +8,7 @@
 		{{ end }}
 		{{ if eq .Site.Params.mode "toggle" -}}
         | <span id="dark-mode-toggle" onclick="toggleTheme()"></span>
-		<script src="{{ absURL "js/themetoggle.js" }}"></script>
+		<script src="{{ "js/themetoggle.js" | relURL }}"></script>
 		{{ end }}
 	</nav>
 </header>

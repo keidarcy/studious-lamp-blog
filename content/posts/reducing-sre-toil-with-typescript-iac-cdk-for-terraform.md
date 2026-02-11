@@ -1,6 +1,8 @@
 +++
 title = 'Reducing SRE Toil with TypeScript IaC - CDK for Terraform'
 description = 'How we empowered developers to manage cloud infrastructure by migrating from Terraform to CDKTF, reducing SRE toil through TypeScript and automated PR workflows.'
+tags = ['sre', 'terraform', 'cdktf', 'typescript', 'infrastructure']
+categories = ['IaC', 'Study']
 date = 2024-12-17T09:21:51+09:00
 +++
 

@@ -2,6 +2,8 @@
 title = 'タイムスライスSLOでDatadogのSLO管理を効率化する'
 date = 2024-12-27T11:52:46+09:00
 description = 'Streamlining Datadog SLO management with time slice SLOS'
+tags = ['datadog', 'slo', 'observability', 'sre', 'monitoring']
+categories = ['Study', 'Content']
 +++
 
 ### はじめに

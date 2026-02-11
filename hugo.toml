@@ -1,6 +1,8 @@
 baseURL = 'https://xingyahao.com/'
 languageCode = 'en-us'
+defaultContentLanguage = 'en'
 title = 'Xing Yahao'
+enableRobotsTXT = true
 
 theme="archie"
 copyright = "© Xing Yahao"
@@ -17,6 +19,20 @@ pagerSize = 10
 [params]
 	mode="toggle"
 	favicon = "https://xingyahao.com/favicon.ico"
+	description = "Engineering blog about AWS, Kubernetes, SRE, and developer productivity."
+
+[related]
+  includeNewer = true
+  threshold = 20
+  toLower = true
+
+[[related.indices]]
+  name = "tags"
+  weight = 100
+
+[[related.indices]]
+  name = "title"
+  weight = 30
 
 # Main menu Items
 
@@ -26,9 +42,24 @@ url = "/"
 weight = 1
 
 [[menu.main]]
+name = "Privacy"
+url = "/privacy"
+weight = 2
+
+[[menu.main]]
 name = "All posts"
 url = "/posts"
-weight = 2
+weight = 3
+
+[[menu.main]]
+name = "Tags"
+url = "/tags"
+weight = 4
+
+[[menu.main]]
+name = "Categories"
+url = "/categories"
+weight = 5
 
 [[params.social]]
 name = "GitHub"
@@ -39,6 +70,11 @@ url = "https://github.com/keidarcy"
 name = "Linkedin"
 icon = "linkedin"
 url = "https://www.linkedin.com/in/xingyahao"
+
+[[params.social]]
+name = "X"
+icon = "twitter"
+url = "https://x.com/keidracy"
 
 [services]
   [services.googleAnalytics]
