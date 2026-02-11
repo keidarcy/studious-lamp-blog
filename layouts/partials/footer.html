@@ -3,7 +3,7 @@
     {{- range $index, $key := .Site.Params.Social -}}
     <a class="soc" href="{{ $key.url }}" rel="me" title="{{ $key.name }}">
       {{- if eq $key.icon "twitter" -}}
-      <span aria-hidden="true">X</span>
+      <span aria-hidden="true">𝕏</span>
       {{- else -}}
       <i data-feather="{{ $key.icon }}"></i>
       {{- end -}}

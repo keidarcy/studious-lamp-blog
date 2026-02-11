@@ -169,4 +169,4 @@ This upgrade helped our team deepen our understanding of EKS, Terraform, and the
 - **High availability matters**. We saw brief (~1 minute) downtime for non-HA services, even though the infrastructure behaved as expected. Going forward, we’ll define clear availability goals for every service.
 - **PodDisruptionBudget configuration** can silently block upgrades if misaligned with replica counts. We’ll revisit our PDB and replica settings to ensure smooth disruptions.
 - **Control plane logging** will be enabled to gain visibility into transient issues and make future upgrades easier to debug.
-- **Maintenance windows may be unnecessary** for critical services if they are properly configured for high availability. This upgrade showed us that a one-hour window wasn’t strictly needed, and we can aim for zero-downtime in future upgrades.+++
+- **Maintenance windows may be unnecessary** for critical services if they are properly configured for high availability. This upgrade showed us that a one-hour window wasn’t strictly needed, and we can aim for zero-downtime in future upgrades.

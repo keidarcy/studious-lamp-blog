@@ -34,4 +34,4 @@ Please understand that we are not liable for any damages caused by the content p
 
 For inquiries, please reply or send a DM on X.
 
-X: [@keidarcy](https://x.com/keidarcy)
+𝕏: [@keidarcy](https://x.com/keidarcy)
