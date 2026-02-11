@@ -2,6 +2,8 @@
 title = 'JavaScript Monorepo 開発改善への取り組みについて(Japanese)'
 date = 2022-12-16T09:25:36+09:00
 description = 'Javascript monorepo development improvement approaches in Japanese'
+tags = ['javascript', 'monorepo', 'yarn', 'developer-experience', 'engineering']
+categories = ['Study', 'Content']
 +++
 
 
@@ -23,7 +25,7 @@ Monorepo(モノレポ)とは、アプリケーションやマイクロサービ�
 - 新規の package を元のモノレポ配下に作ることができて、既存のロジックなどを簡易に再利用できました。
 - ローカルサーバの立ち上がる時間は元の50%まで激減して、開発者体験向上や開発スピードが上がりました。
 
-# 様々な取り組み
+## 様々な取り組み
 
 ## shared リポジトリの作成
 
@@ -92,7 +94,7 @@ dynamic config は通常の workflow の前に、setup workflow 追加されて�
 
 今後は引き続き各 microservice の CI を独立して、既存のレガシーの CI の lint や test なども private orbs のコマンドに集約、新規追加や修正などをより便利にできるように目指しています。
 
-# まとめと今後の動き
+## まとめと今後の動き
 
 一年間通して、沢山の改善を行って、良い結果になったと思いますが、改善できるところまだまだ沢山あります。例えば、次の OKR として、開発環境の改善として、サーバをより早く立ち上がり、Unit テストの実行時間の減少があります。すでに、分割した別のリポジトリに存在しているプロジェクトを恩恵を受けるため、メインのモノレポにマージ。アプリエンジニアもサーバアラートを作成できるように、terraform を [HCL](https://github.com/hashicorp/hcl) から [CDKTF](https://github.com/hashicorp/terraform-cdk) に移行してモノレポに追加などがあります。
 

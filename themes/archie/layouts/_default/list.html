@@ -1,4 +1,6 @@
 {{ define "main" }}
+<div class="content-layout">
+<main class="list">
 {{ if isset .Data "Term" }}
 <h1>Entries tagged - "{{ .Data.Term }}"</h1>
 {{ else }}
@@ -8,10 +10,15 @@
 <ul class="posts">
 	{{- range .Data.Pages -}}
 		{{- if (not (in (.Site.Params.excludedTypes | default (slice "page")) .Type)) -}}
-		<li class="post">
+		<li class="post" data-search-item data-search-text="{{ printf "%s %s" .Title (.Summary | plainify) | lower }}">
 			<a href="{{ .RelPermalink }}">{{.Title}}</a> <span class="meta">{{ dateFormat ":date_medium" .Date }}{{ if .Draft }} <span class="draft-label">DRAFT</span> {{ end }}</span>
 		</li>
 		{{- end -}}
 	{{- end -}}
 </ul>
+<p class="search-empty" data-search-empty hidden>No matching posts found.</p>
+<script src="{{ "js/search.js" | relURL }}"></script>
+</main>
+{{ partial "taxonomy-sidebar.html" . }}
+</div>
 {{ end }}

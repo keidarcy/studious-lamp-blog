@@ -2,6 +2,8 @@
 title = 'Javascript Monorepo Development Improvement Approaches'
 date = 2023-01-16T09:25:36+09:00
 description = 'Javascript monorepo development improvement approaches'
+tags = ['javascript', 'monorepo', 'yarn', 'developer-experience', 'engineering']
+categories = ['Study', 'Content']
 +++
 
 Monorepo (monorepo) refers to a pattern where all code of an application or microservice is stored in a single monolithic repository (usually Git).
@@ -22,7 +24,7 @@ I put my team in charge of these improvement tasks, and we have taken various me
 - We were able to create new packages under the original monorepo, and we were able to reuse existing logic, etc. in a simple way.
 - Local server startup time has been drastically reduced to 50% of the original time, improving the developer experience and increasing development speed.
 
-# Various initiatives
+## Various initiatives
 
 ## Creating a shared repository
 
@@ -91,7 +93,7 @@ dynamic config is a setup workflow that is added before the normal workflow and 
 
 We will continue to make CI for each microservice independent, and also consolidate existing legacy CI such as lint and test into private orbs commands, aiming to make it more convenient to add and modify new applications.
 
-# Conclusion and future moves
+## Conclusion and future moves
 
 We have made a lot of improvements throughout the year, and I think we have achieved good results, but there are still many areas that can be improved. For example, the next OKRs are to improve the development environment by getting the server up and running faster and decreasing the time to run Unit tests. Merging into the main monorepo to benefit projects that already exist in separate, split repositories. Terraform from [HCL](https://github.com/hashicorp/hcl) to [CDKTF](https://github.com/hashicorp/terraform-cdk) so that app engineers can also create server alerts. Migrated and added to monorepo, etc.
 

@@ -1,48 +1,66 @@
 {{ define "main" }}
-<main>
-	<article>
-		<div class="title">
-			<h1 class="title">{{ .Title }}</h1>
-			<div class="meta">Posted on {{ dateFormat ":date_medium" .Date }}{{ if .Draft }} <span class="draft-label">DRAFT</span> {{ end }}</div>
-		</div>
-		{{ if isset .Params "tldr" }}
-		<div class="tldr">
-			<strong>tl;dr:</strong>
-			{{ .Params.tldr }}
-		</div>{{ end }}
+{{ $toc := .TableOfContents }}
+<div class="content-layout post-layout">
+	<main>
+		<article>
+			<div class="title">
+				<h1 class="title">{{ .Title }}</h1>
+				<div class="meta">Posted on {{ dateFormat ":date_medium" .Date }}{{ if .Draft }} <span class="draft-label">DRAFT</span> {{ end }}</div>
+			</div>
+			{{ if isset .Params "tldr" }}
+			<div class="tldr">
+				<strong>tl;dr:</strong>
+				{{ .Params.tldr }}
+			</div>{{ end }}
 
-		{{ if isset .Params "toc" }}
-		<div class="toc">
-		<strong>Table of contents:</strong>
-		{{ .TableOfContents }}
-		</div>{{ end }}
+			<section class="body">
+				{{ .Content }}
+			</section>
 
-		<section class="body">
-			{{ .Content }}
-		</section>
+			<div class="post-tags">
+				{{ if ne .Type "page" }}
+				{{ if .Params.tags }}
+				<nav class="nav tags">
+					<ul class="tags">
+						{{ range .Params.tags }}
+						<li><a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}">{{ . }}</a></li>
+						{{ end }}
+					</ul>
+				</nav>
+				{{ end }}
+				{{ end }}
+			</div>
 
-		<div class="post-tags">
-			{{ if ne .Type "page" }}
-			{{ if gt .Params.tags 0 }}
-			<nav class="nav tags">
-				<ul class="tags">
-					{{ range .Params.tags }}
-					<li><a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}">{{ . }}</a></li>
+			{{ $related := .Site.RegularPages.Related . | first 4 }}
+			{{ if gt (len $related) 0 }}
+			<section class="related-posts">
+				<h2>Related posts</h2>
+				<ul>
+					{{ range $related }}
+					<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
 					{{ end }}
 				</ul>
-			</nav>
+			</section>
 			{{ end }}
+			{{- $.Scratch.Set "isDisqus" true -}}
+			<!-- Check if disqus short name is given -->
+			{{ if not .Site.Config.Services.Disqus.Shortname }}
+			{{- $.Scratch.Set "isDisqus" false -}}
 			{{ end }}
-		</div>
-		{{- $.Scratch.Set "isDisqus" true -}}
-		<!-- Check if disqus short name is given -->
-		{{ if not .Site.Config.Services.Disqus.Shortname }}
-		{{- $.Scratch.Set "isDisqus" false -}}
-		{{ end }}
 
-		{{- if eq ($.Scratch.Get "isDisqus") true -}}
-		{{- partial "disqus.html" . -}}
-		{{- end -}}
-	</article>
-</main>
+			{{- if eq ($.Scratch.Get "isDisqus") true -}}
+			{{- partial "disqus.html" . -}}
+			{{- end -}}
+		</article>
+	</main>
+
+	{{ if in $toc "<li>" }}
+	<aside class="taxonomy-sidebar toc-sidebar" aria-label="Table of contents">
+		<section class="taxonomy-group toc-panel">
+			<h2>Table of contents</h2>
+			{{ $toc }}
+		</section>
+	</aside>
+	{{ end }}
+</div>
 {{ end }}

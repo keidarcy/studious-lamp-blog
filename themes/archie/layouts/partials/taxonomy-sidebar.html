@@ -1,0 +1,38 @@
+<aside class="taxonomy-sidebar" aria-label="Taxonomies">
+  <section class="taxonomy-group">
+    <h2>Search</h2>
+    <div class="search-box side-search-box">
+      <label class="search-label" for="post-search">Search posts</label>
+      <div class="search-input-wrap">
+        <span class="search-icon" aria-hidden="true">🔎</span>
+        <input id="post-search" type="search" placeholder="Search articles..." autocomplete="off" data-search-input />
+      </div>
+    </div>
+  </section>
+
+  {{ with .Site.Taxonomies.tags }}
+  <section class="taxonomy-group">
+    <h2>Tags</h2>
+    <ul class="taxonomy-cloud">
+      {{ range .Alphabetical }}
+      <li>
+        <a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }} <span>{{ .Count }}</span></a>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+
+  {{ with .Site.Taxonomies.categories }}
+  <section class="taxonomy-group">
+    <h2>Categories</h2>
+    <ul class="taxonomy-cloud">
+      {{ range .Alphabetical }}
+      <li>
+        <a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }} <span>{{ .Count }}</span></a>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+</aside>

@@ -2,6 +2,8 @@
 title = 'Shortcomings of npm/yarn and reasons for recommending pnpm'
 date = 2022-01-10T11:52:46+09:00
 description = 'npm vs yarn vs pnpm'
+tags = ['nodejs', 'npm', 'yarn', 'pnpm', 'javascript']
+categories = ['Study', 'DevTools']
 +++
 
 ## What is pnpm?

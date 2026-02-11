@@ -1,10 +1,12 @@
 +++
 title = 'How Do We Optimize Mongodb Latency and Save Money'
 description = 'Here is how I reduce MongoDB latency and save cloud service cost'
+tags = ['mongodb', 'performance', 'database', 'cost-optimization', 'sre']
+categories = ['AWS', 'Study']
 date = 2024-01-04T22:21:06+09:00
 +++
 
-# Context
+## Context
 
 My organization has used MongoDB on MongoDB Atlas for over 6 years. Our backend API language is TypeScript, and we use Mongoose as our ORM. While we appreciate our tech stack's productivity, we also find it challenging to improve server endpoint latency and balance cloud costs.
 

@@ -1,6 +1,8 @@
 +++
 title = 'kubectl-execrec: Session Recording for kubectl exec for auditing and compliance with security'
 description = 'The plugin you need just record `kubectl exec` sessions with minimal changes to existing workflows. No complex setup, no additional infrastructure, just session recording.'
+tags = ['kubernetes', 'kubectl', 'security', 'compliance', 'cli']
+categories = ['AWS', 'DevTools']
 date = 2025-08-11T18:23:00+09:00
 +++
 

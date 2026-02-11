@@ -1,6 +1,8 @@
 +++
 title = 'AWS ECSの日常運用とセキュリティの改善ためのE1sの使用'
 description = 'How we improved our daily operations by integrating e1s with ECS Exec with simplified operations, enhanced security through IAM roles workflow.'
+tags = ['aws', 'ecs', 'security', 'sre', 'e1s']
+categories = ['AWS', 'Study']
 date = 2024-12-31T09:21:51+09:00
 +++
 
